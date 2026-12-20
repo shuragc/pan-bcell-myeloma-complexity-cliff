@@ -1,0 +1,371 @@
+model_id	model_name	BROAD_ID	COSMIC_ID	cancer_type	cancer_type_detail	lineage_group	mutational_burden	ploidy
+SIDM00087	RPMI-8226	ACH-000817	905964	Plasma Cell Myeloma	Plasma Cell Myeloma	MM	12.43333333	2.914442215
+SIDM00096	SR	ACH-000338;ACH-000338	905965	T-Cell Non-Hodgkin's Lymphoma	Anaplastic Large Cell Lymphoma	Other_Heme	4.833333333	2.103968851
+SIDM00072	C8166	ACH-000206	906829	Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM00153	MOLT-3	ACH-000964	1330953	T-Lymphoblastic Leukemia	Adult T Acute Lymphoblastic Leukemia	Other_Heme		
+SIDM00288	Tanoue	ACH-001669		B-Lymphoblastic Leukemia	Childhood B Acute Lymphoblastic Leukemia	Other_Heme		
+SIDM00211	ALL-PO	ACH-002209	910944	B-Lymphoblastic Leukemia	Childhood B Acute Lymphoblastic Leukemia	Other_Heme	6.833333333	2.522816975
+SIDM00233	ATN-1	ACH-002058	910687	T-Lymphoblastic Leukemia	Adult T Acute Lymphoblastic Leukemia	Other_Heme	12.3	3.902689596
+SIDM00430	MOLT-17			T-Lymphoblastic Leukemia	Childhood T Acute Lymphoblastic Leukemia	Other_Heme		
+SIDM00432	MOLT-14			T-Lymphoblastic Leukemia	Childhood T Acute Lymphoblastic Leukemia	Other_Heme		
+SIDM00277	EoL-1-cell	ACH-000198	906856	Acute Myeloid Leukemia	Chronic Eosinophilic Leukemia	Other_Heme	10.4	2.127154189
+SIDM00283	CTB-1	ACH-002221	949088	B-Cell Non-Hodgkin's Lymphoma	Diffuse Large B-Cell Lymphoma	Mature_B_Lymphoma_CLL	14.7	2.085614005
+SIDM00287	BALL-1	ACH-002211	910705	B-Lymphoblastic Leukemia	Adult B Acute Lymphoblastic Leukemia	Other_Heme	10.43333333	2.113523952
+SIDM00289	HAL-01	ACH-002241	949153	B-Lymphoblastic Leukemia	Childhood B Acute Lymphoblastic Leukemia	Other_Heme	9.466666667	1.961711895
+SIDM00308	KU812	ACH-000074	907311	Chronic Myelogenous Leukemia	Chronic Myelogenous Leukemia	Other_Heme	6.666666667	2.545159925
+SIDM00312	L-363	ACH-000183	924239	Plasma Cell Myeloma	Plasma Cell Myeloma	MM	8.4	2.094163758
+SIDM00313	L-1236	ACH-000702	1330935	Hodgkin's Lymphoma	Hodgkin's Lymphoma	Other_Heme	16.1	2.812988288
+SIDM00436	MOLM-14	ACH-001574		Acute Myeloid Leukemia	Adult Acute Myeloid Leukemia	Other_Heme		
+SIDM00439	ML-3			Acute Myeloid Leukemia	Adult Acute Myeloid Leukemia	Other_Heme		
+SIDM00440	ML-1			Acute Myeloid Leukemia	Adult Acute Myeloid Leukemia	Other_Heme		
+SIDM00456	OPM-1	ACH-000057		Plasma Cell Myeloma	Plasma Cell Myeloma	MM		
+SIDM00323	TK	ACH-002313	1331045	B-Cell Non-Hodgkin's Lymphoma	B-Cell Non-Hodgkin's Lymphoma	Mature_B_Lymphoma_CLL	12.03333333	2.987986555
+SIDM00329	L-540	ACH-000806	907323	Hodgkin's Lymphoma	Hodgkin's Lymphoma	Other_Heme	21.53333333	2.891675595
+SIDM00331	MHH-CALL-2	ACH-000020	908132	B-Lymphoblastic Leukemia	Childhood B Acute Lymphoblastic Leukemia	Other_Heme	1.9	2.111592763
+SIDM00338	ME-1	ACH-000439	1330942	Acute Myeloid Leukemia	Adult Acute Myeloid Leukemia	Other_Heme	9.766666667	2.032218908
+SIDM00340	LP-1	ACH-000204	907791	Plasma Cell Myeloma	Plasma Cell Myeloma	MM	6.533333333	3.473378305
+SIDM00342	LOUCY	ACH-000104	907789	T-Lymphoblastic Leukemia	Adult T Acute Lymphoblastic Leukemia	Other_Heme	6.033333333	3.763594924
+SIDM00346	LAMA-84	ACH-000301	907783	Chronic Myelogenous Leukemia	Chronic Myelogenous Leukemia	Other_Heme	5.966666667	3.084595091
+SIDM00362	P32-ISH	ACH-002293	1330987	Burkitt's Lymphoma	Burkitt's Lymphoma	Mature_B_Lymphoma_CLL	7.7	1.953243498
+SIDM00370	TALL-1	ACH-000197	909762	T-Lymphoblastic Leukemia	Adult T Acute Lymphoblastic Leukemia	Other_Heme	9.566666667	3.771135288
+SIDM00374	SLVL	ACH-002062	1331032	B-Cell Non-Hodgkin's Lymphoma	Splenic Marginal Zone B-Cell Lymphoma with Villous Lymphocytes	Mature_B_Lymphoma_CLL	15.13333333	3.505262234
+SIDM00380	SKM-1	ACH-000373	909722	Acute Myeloid Leukemia	Adult Acute Myeloid Leukemia	Other_Heme	10.2	4.958364645
+SIDM00384	SCC-3	ACH-001642	910930	B-Cell Non-Hodgkin's Lymphoma	B-Cell Non-Hodgkin's Lymphoma	Mature_B_Lymphoma_CLL	11.73333333	2.063606196
+SIDM00389	SU-DHL-10	ACH-000271	1331033	B-Cell Non-Hodgkin's Lymphoma	Diffuse Large B-Cell Lymphoma	Mature_B_Lymphoma_CLL	5.733333333	2.032496202
+SIDM00390	SU-DHL-1	ACH-000664	909742	T-Cell Non-Hodgkin's Lymphoma	Anaplastic Large Cell Lymphoma	Other_Heme	12.1	3.318814201
+SIDM00391	SK-MM-2	ACH-000363	753612	Plasma Cell Myeloma	Plasma Cell Myeloma	MM	7.333333333	1.900908086
+SIDM00396	SIG-M5	ACH-000112	909715	Acute Myeloid Leukemia	Adult Acute Myeloid Leukemia	Other_Heme	6.266666667	3.356318286
+SIDM00403	RPMI-8402	ACH-000636	909702	T-Lymphoblastic Leukemia	Childhood T Acute Lymphoblastic Leukemia	Other_Heme	13.3	3.685253765
+SIDM00405	SU-DHL-4	ACH-000365	1331035	B-Cell Non-Hodgkin's Lymphoma	Diffuse Large B-Cell Lymphoma	Mature_B_Lymphoma_CLL	7.166666667	2.130016774
+SIDM00406	SU-DHL-5	ACH-000660	1331036	B-Cell Non-Hodgkin's Lymphoma	Diffuse Large B-Cell Lymphoma	Mature_B_Lymphoma_CLL	10.03333333	3.868493705
+SIDM00407	SU-DHL-6	ACH-000611	1331037	B-Cell Non-Hodgkin's Lymphoma	Diffuse Large B-Cell Lymphoma	Mature_B_Lymphoma_CLL	10.43333333	1.991595624
+SIDM00410	YT	ACH-002317	946358	Other Blood Cancers	Natural Killer Cell Lymphoblastic Leukemia or Lymphoma	Other_Heme	18.63333333	3.674693941
+SIDM00413	WSU-DLCL2	ACH-000534	1331050	B-Cell Non-Hodgkin's Lymphoma	Diffuse Large B-Cell Lymphoma	Mature_B_Lymphoma_CLL	6.966666667	2.010552872
+SIDM00415	ROS-50	ACH-001639	1331025	B-Cell Non-Hodgkin's Lymphoma	Diffuse Large B-Cell Lymphoma	Mature_B_Lymphoma_CLL	6.133333333	3.503670324
+SIDM00416	VAL	ACH-001703	1331048	B-Cell Non-Hodgkin's Lymphoma	Diffuse Large B-Cell Lymphoma	Mature_B_Lymphoma_CLL	7.366666667	2.102545009
+SIDM00417	U-266	ACH-000626	753615	Plasma Cell Myeloma	Plasma Cell Myeloma	MM	10.4	2.007162165
+SIDM00563	MY			Other Blood Cancers	Acute Biphenotypic Leukemia	Other_Heme		
+SIDM00593	HEL-92-1-7	ACH-000005	907054	Acute Myeloid Leukemia	Erythroleukemia	Other_Heme		
+SIDM00421	SUP-M2	ACH-000226	1331040	T-Cell Non-Hodgkin's Lymphoma	Anaplastic Large Cell Lymphoma	Other_Heme	5.866666667	2.186875473
+SIDM00423	SU-DHL-8	ACH-000656	1331038	B-Cell Non-Hodgkin's Lymphoma	Diffuse Large B-Cell Lymphoma	Mature_B_Lymphoma_CLL	11.7	2.15408807
+SIDM00424	U-698-M	ACH-001680	909777	B-Cell Non-Hodgkin's Lymphoma	Precursor Lymphoblastic Lymphoma	Mature_B_Lymphoma_CLL	10.53333333	2.083801224
+SIDM00428	NB4	ACH-000294	1323913	Acute Myeloid Leukemia	Acute Promyelocytic Leukemia	Other_Heme	7.066666667	3.411604635
+SIDM00434	MOLP-8	ACH-000745	1330950	Plasma Cell Myeloma	Plasma Cell Myeloma	MM	13.56666667	2.976832873
+SIDM00437	MOLM-13	ACH-000362	1330947	Acute Myeloid Leukemia	Adult Acute Myeloid Leukemia	Other_Heme	9.833333333	2.167819827
+SIDM00441	ML-2	ACH-002273	908141	Acute Myeloid Leukemia	Adult Acute Myeloid Leukemia	Other_Heme	5.5	1.97531568
+SIDM00443	NU-DUL-1	ACH-000287	1330982	B-Cell Non-Hodgkin's Lymphoma	Diffuse Large B-Cell Lymphoma	Mature_B_Lymphoma_CLL	8.7	1.936997338
+SIDM00446	OCI-AML2	ACH-000113	910947	Acute Myeloid Leukemia	Adult Acute Myeloid Leukemia	Other_Heme	5.033333333	2.098782056
+SIDM00448	RC-K8	ACH-001638	1330995	B-Cell Non-Hodgkin's Lymphoma	Diffuse Large B-Cell Lymphoma	Mature_B_Lymphoma_CLL	18.83333333	2.072283791
+SIDM00449	RCH-ACV	ACH-000922	1330994	B-Lymphoblastic Leukemia	Childhood B Acute Lymphoblastic Leukemia	Other_Heme	33.2	2.035776948
+SIDM00450	PL-21	ACH-000218	1330991	Acute Myeloid Leukemia	Acute Myeloid Leukemia	Other_Heme	10.96666667	3.795794615
+SIDM00451	PF-382	ACH-000937	909260	T-Lymphoblastic Leukemia	Childhood T Acute Lymphoblastic Leukemia	Other_Heme	49.63333333	3.915856855
+SIDM00457	OPM-2	ACH-000024	909249	Plasma Cell Myeloma	Plasma Cell Myeloma	MM	14.33333333	3.226166677
+SIDM00458	OCI-M1	ACH-000751	1330985	Acute Myeloid Leukemia	Adult Acute Myeloid Leukemia	Other_Heme	10.16666667	3.155959625
+SIDM00460	OCI-LY-19	ACH-000124	1330984	B-Cell Non-Hodgkin's Lymphoma	Diffuse Large B-Cell Lymphoma	Mature_B_Lymphoma_CLL	5.366666667	1.986638831
+SIDM00461	OCI-AML5	ACH-000065	1330983	Acute Myeloid Leukemia	Adult Acute Myeloid Leukemia	Other_Heme	10.06666667	2.048926696
+SIDM00462	OCI-AML3	ACH-000336	1290455	Acute Myeloid Leukemia	Adult Acute Myeloid Leukemia	Other_Heme	5.433333333	2.057656012
+SIDM00463	P12-ICHIKAWA	ACH-000372	909251	T-Lymphoblastic Leukemia	Childhood T Acute Lymphoblastic Leukemia	Other_Heme	10.96666667	3.668982105
+SIDM00467	QIMR-WIL	ACH-002299	910545	Acute Myeloid Leukemia	Acute Myeloid Leukemia	Other_Heme	5.366666667	1.976530861
+SIDM00624	MM1			Plasma Cell Myeloma	Plasma Cell Myeloma	MM		
+SIDM00635	MC-CAR-Z2			Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM00656	MUTZ-1			Burkitt's Lymphoma	Epstein-Barr Virus-Related Burkitt s Lymphoma	Mature_B_Lymphoma_CLL		
+SIDM00643	NCI-BL1395	ACH-002363		Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM00482	RPMI-8866	ACH-002302	910544	Chronic Myelogenous Leukemia	Chronic Myelogenous Leukemia	Other_Heme	14.7	2.008588553
+SIDM00495	A3-KAW	ACH-000697	910935	B-Cell Non-Hodgkin's Lymphoma	Diffuse Large B-Cell Lymphoma	Mature_B_Lymphoma_CLL	18.93333333	2.043815934
+SIDM00502	A4-Fuk	ACH-000157	910934	B-Lymphoblastic Leukemia	Adult B Acute Lymphoblastic Leukemia	Other_Heme	10.53333333	2.065849326
+SIDM00526	MEG-01	ACH-000072	908126	Chronic Myelogenous Leukemia	Chronic Myelogenous Leukemia	Other_Heme	8.333333333	2.534788181
+SIDM00701	NCI-BL2122	ACH-002370		Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM00549	LC4-1	ACH-002267	907787	B-Lymphoblastic Leukemia	Childhood B Acute Lymphoblastic Leukemia	Other_Heme	9.766666667	1.95738756
+SIDM00553	KY821	ACH-002262	907300	Acute Myeloid Leukemia	Acute Myelomonocytic Leukemia	Other_Heme	8.8	3.83651946
+SIDM00561	MLMA	ACH-002274	908142	Other Blood Cancers	Hairy Cell Leukemia	Other_Heme	11.63333333	2.018522633
+SIDM00576	NKM-1	ACH-002290	908448	Acute Myeloid Leukemia	Adult Acute Myeloid Leukemia	Other_Heme	10.96666667	1.964432613
+SIDM00580	NOMO-1	ACH-000168	908451	Acute Myeloid Leukemia	Adult Acute Monocytic Leukemia	Other_Heme	8.233333333	2.056642134
+SIDM00594	HEL	ACH-000004	907053	Acute Myeloid Leukemia	Erythroleukemia	Other_Heme	6.733333333	2.749970851
+SIDM00752	NCI-BL1770	ACH-002365		Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM00811	PLB-985	ACH-000034		Acute Myeloid Leukemia	Adult Acute Myeloid Leukemia	Other_Heme		
+SIDM00825	COLO-197			Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM00827	MEC-2	ACH-001121	1330944	Other Blood Cancers	Chronic Lymphocytic Leukemia	Mature_B_Lymphoma_CLL		
+SIDM00623	Mo-T	ACH-002339	908149	Other Blood Cancers	Hairy Cell Leukemia	Other_Heme	4.333333333	1.961783963
+SIDM00637	MC116	ACH-000583	907799	B-Cell Non-Hodgkin's Lymphoma	B-Cell Non-Hodgkin's Lymphoma	Mature_B_Lymphoma_CLL	8.266666667	2.091960668
+SIDM00843	TDL-4			Burkitt's Lymphoma	Epstein-Barr Virus-Related Burkitt s Lymphoma	Mature_B_Lymphoma_CLL		
+SIDM00851	HuT-78	ACH-000509	1327758	T-Cell Non-Hodgkin's Lymphoma	Mycosis Fungoides and Sezary Syndrome	Other_Heme		
+SIDM00862	EB-1	ACH-000877	906845	Burkitt's Lymphoma	Epstein-Barr Virus-Related Burkitt s Lymphoma	Mature_B_Lymphoma_CLL		
+SIDM00880	HCC1428-BL			Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM00871	HCC1954-BL	ACH-002384		Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM00657	MV-4-11	ACH-000045	908156	Acute Myeloid Leukemia	Childhood Acute Differentiated Monocytic Leukemia	Other_Heme	4.566666667	2.012127396
+SIDM00668	Hs-445	ACH-002245	1322218	Non-Cancerous	Non-Cancerous	Other_Heme	5.366666667	2.035103733
+SIDM00671	HH	ACH-000061	907056	T-Cell Non-Hodgkin's Lymphoma	Cutaneous T-Cell Lymphoma	Other_Heme	6.666666667	1.954230322
+SIDM00688	JSC-1	ACH-002253	1327769	B-Cell Non-Hodgkin's Lymphoma	Primary Effusion Lymphoma	Mature_B_Lymphoma_CLL	22.36666667	3.454416239
+SIDM00689	JM1	ACH-000151	1327768	B-Lymphoblastic Leukemia	B Acute Lymphoblastic Leukemia	Other_Heme	5.333333333	2.272725065
+SIDM00908	COLO-829BL	ACH-002380		Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM00991	PEER	ACH-000519	909261	T-Lymphoblastic Leukemia	Childhood T Acute Lymphoblastic Leukemia	Other_Heme		
+SIDM01014	JURL-MK2			Chronic Myelogenous Leukemia	Chronic Myelogenous Leukemia	Other_Heme		
+SIDM01035	KMS-12-PE	ACH-001103	753568	Plasma Cell Myeloma	Plasma Cell Myeloma	MM		
+SIDM01046	EM-3			Chronic Myelogenous Leukemia	Chronic Myelogenous Leukemia	Other_Heme		
+SIDM01022	MONO-MAC-1	ACH-001129	1330955	Acute Myeloid Leukemia	Adult Acute Monocytic Leukemia	Other_Heme		
+SIDM00785	KG-1	ACH-000386	907278	Acute Myeloid Leukemia	Adult Acute Myeloid Leukemia	Other_Heme	6.366666667	1.985699079
+SIDM00791	K-562	ACH-000551	905940	Chronic Myelogenous Leukemia	Chronic Myelogenous Leukemia	Other_Heme	11.1	2.960465231
+SIDM00793	EB-3	ACH-002236	906847	Burkitt's Lymphoma	Epstein-Barr Virus-Related Burkitt s Lymphoma	Mature_B_Lymphoma_CLL	11.06666667	1.970598774
+SIDM00952	CRO-AP2	ACH-002220	906807	B-Cell Non-Hodgkin's Lymphoma	Primary Effusion Lymphoma	Mature_B_Lymphoma_CLL	13.56666667	2.246160158
+SIDM00829	HL-60	ACH-000002	905938	Acute Myeloid Leukemia	Adult Acute Myeloid Leukemia	Other_Heme	3.766666667	1.907132987
+SIDM01091	RF-1			B-Cell Non-Hodgkin's Lymphoma	Lymphoma	Mature_B_Lymphoma_CLL		
+SIDM01075	WIL2-S			Non-Cancerous	Hereditary Spherocytosis	Other_Heme		
+SIDM01094	Ramos	ACH-001636		Burkitt's Lymphoma	Burkitt's Lymphoma	Mature_B_Lymphoma_CLL		
+SIDM00844	Raji	ACH-000654	909262	Burkitt's Lymphoma	Epstein-Barr Virus-Related Burkitt s Lymphoma	Mature_B_Lymphoma_CLL	9.8	1.976071923
+SIDM00854	GA-10	ACH-000162	1303896	Burkitt's Lymphoma	Burkitt's Lymphoma	Mature_B_Lymphoma_CLL	6.433333333	3.989148709
+SIDM00886	DB	ACH-000334	906832	B-Cell Non-Hodgkin's Lymphoma	Diffuse Large B-Cell Lymphoma	Mature_B_Lymphoma_CLL	8.833333333	3.15790765
+SIDM00895	BC-3	ACH-002215	910918	B-Cell Non-Hodgkin's Lymphoma	Primary Effusion Lymphoma	Mature_B_Lymphoma_CLL	23.56666667	2.030635593
+SIDM00896	BC-1	ACH-002214	910919	B-Cell Non-Hodgkin's Lymphoma	Primary Effusion Lymphoma	Mature_B_Lymphoma_CLL	6.866666667	2.223826789
+SIDM01143	NK-92			Other Blood Cancers	Natural Killer Cell Lymphoblastic Leukemia or Lymphoma	Other_Heme		
+SIDM00907	CA46	ACH-000440	910703	Burkitt's Lymphoma	Burkitt's Lymphoma	Mature_B_Lymphoma_CLL	9.833333333	4.013405939
+SIDM00917	CESS	ACH-002218	910688	Acute Myeloid Leukemia	Acute Myeloid Leukemia	Other_Heme	7.6	2.00177214
+SIDM00949	DEL	ACH-000233	906836	T-Cell Non-Hodgkin's Lymphoma	Anaplastic Large Cell Lymphoma	Other_Heme	7.2	3.232636805
+SIDM00400	SC-1	ACH-002392;ACH-002303	1331031;1331030	B-Cell Non-Hodgkin's Lymphoma	Follicular Lymphoma	Mature_B_Lymphoma_CLL	5.3	2.001320921
+SIDM00959	CMK	ACH-000641	910566	Acute Myeloid Leukemia	Childhood Acute Megakaryoblastic Leukemia	Other_Heme	14.46666667	3.704122434
+SIDM00962	BV-173	ACH-000432	910710	Chronic Myelogenous Leukemia	Chronic Myelogenous Leukemia	Other_Heme	8.433333333	2.0048113
+SIDM01195	U-937	ACH-000406	998206	Acute Myeloid Leukemia	Adult Acute Monocytic Leukemia	Other_Heme		
+SIDM01207	NC-37			Burkitt's Lymphoma	Epstein-Barr Virus-Related Burkitt s Lymphoma	Mature_B_Lymphoma_CLL		
+SIDM00981	DOHH-2	ACH-000056	906842	B-Cell Non-Hodgkin's Lymphoma	Diffuse Large B-Cell Lymphoma	Mature_B_Lymphoma_CLL	5.0	1.997877943
+SIDM00985	BL-41	ACH-000245	910706	Burkitt's Lymphoma	Burkitt's Lymphoma	Mature_B_Lymphoma_CLL	6.833333333	3.107607582
+SIDM00993	AMO-1	ACH-000838	1295741	Plasma Cell Myeloma	Plasma Cell Myeloma	MM	16.3	3.496529914
+SIDM00994	ALL-SIL	ACH-000105	1295740	T-Lymphoblastic Leukemia	Childhood T Acute Lymphoblastic Leukemia	Other_Heme	6.866666667	2.04827072
+SIDM01003	KE-37	ACH-000101	907277	T-Lymphoblastic Leukemia	Adult T Acute Lymphoblastic Leukemia	Other_Heme	5.3	1.979310724
+SIDM01005	KASUMI-1	ACH-000263	907275	Acute Myeloid Leukemia	Childhood Acute Myeloid Leukemia with Maturation	Other_Heme	8.733333333	1.928838491
+SIDM01006	KARPAS-620	ACH-000193	1327775	Plasma Cell Myeloma	Plasma Cell Myeloma	MM	5.666666667	2.893898687
+SIDM01007	KARPAS-45	ACH-002256	907272	T-Lymphoblastic Leukemia	Childhood T Acute Lymphoblastic Leukemia	Other_Heme	152.0666667	3.680622722
+SIDM01008	KARPAS-422	ACH-000315	907274	B-Cell Non-Hodgkin's Lymphoma	Diffuse Large B-Cell Lymphoma	Mature_B_Lymphoma_CLL	10.76666667	2.080480651
+SIDM01221	JKT-beta-del			T-Lymphoblastic Leukemia	Childhood T Acute Lymphoblastic Leukemia	Other_Heme		
+SIDM01223	I-2-1			T-Lymphoblastic Leukemia	Childhood T Acute Lymphoblastic Leukemia	Other_Heme		
+SIDM01224	I-9-2			T-Lymphoblastic Leukemia	Childhood T Acute Lymphoblastic Leukemia	Other_Heme		
+SIDM01227	NAMALWA-PNT			Burkitt's Lymphoma	Epstein-Barr Virus-Related Burkitt s Lymphoma	Mature_B_Lymphoma_CLL		
+SIDM01230	LAMA-87			Chronic Myelogenous Leukemia	Chronic Myelogenous Leukemia	Other_Heme		
+SIDM01235	CMK11-5	ACH-001036		Acute Myeloid Leukemia	Childhood Acute Megakaryoblastic Leukemia	Other_Heme		
+SIDM01238	ST			B-Lymphoblastic Leukemia	Childhood B Acute Lymphoblastic Leukemia	Other_Heme		
+SIDM01243	A3			T-Lymphoblastic Leukemia	Childhood T Acute Lymphoblastic Leukemia	Other_Heme		
+SIDM01249	AGR-ON			T-Lymphoblastic Leukemia	Childhood T Acute Lymphoblastic Leukemia	Other_Heme		
+SIDM01252	GA-10-Clone-4		906867	Burkitt's Lymphoma	Burkitt's Lymphoma	Mature_B_Lymphoma_CLL		
+SIDM01255	GA-10 (Clone 20)			Burkitt's Lymphoma	Burkitt's Lymphoma	Mature_B_Lymphoma_CLL		
+SIDM00984	BONNA-12	ACH-001452	906695	Other Blood Cancers	Hairy Cell Leukemia	Other_Heme	4.766666667	2.03884183
+SIDM01010	KARPAS-299	ACH-000053	907273	T-Cell Non-Hodgkin's Lymphoma	Anaplastic Large Cell Lymphoma	Other_Heme	5.2	1.899098452
+SIDM01011	KARPAS-1106P	ACH-002254	1327773	B-Cell Non-Hodgkin's Lymphoma	Mediastinal Thymic Large B-Cell Cell Lymphoma	Mature_B_Lymphoma_CLL	10.2	2.09120329
+SIDM01012	JVM-3	ACH-000346	907270	Other Blood Cancers	B-Cell Prolymphocytic Leukemia	Other_Heme	7.233333333	3.992141663
+SIDM01013	JVM-2	ACH-000106	907269	B-Cell Non-Hodgkin's Lymphoma	Mantle Cell Lymphoma	Mature_B_Lymphoma_CLL	5.333333333	2.010371169
+SIDM01015	JURL-MK1	ACH-000326	1327771	Chronic Myelogenous Leukemia	Chronic Myelogenous Leukemia	Other_Heme	6.633333333	1.90413925
+SIDM01262	2B8			Burkitt's Lymphoma	Epstein-Barr Virus-Related Burkitt s Lymphoma	Mature_B_Lymphoma_CLL		
+SIDM01264	MM1R			Plasma Cell Myeloma	Plasma Cell Myeloma	MM		
+SIDM01017	KARPAS-231	ACH-002255	1327774	B-Lymphoblastic Leukemia	Adult B Acute Lymphoblastic Leukemia	Other_Heme	6.633333333	2.052086296
+SIDM01018	KM-H2	ACH-000815	909976	Hodgkin's Lymphoma	Hodgkin's Lymphoma	Other_Heme	24.0	2.863161805
+SIDM01019	KMOE-2	ACH-002258	907280	Acute Myeloid Leukemia	Erythroleukemia	Other_Heme	22.8	3.628740624
+SIDM01020	KMS-12-BM	ACH-000380	907281	Plasma Cell Myeloma	Plasma Cell Myeloma	MM	11.26666667	3.410585218
+SIDM01023	MONO-MAC-6	ACH-000006	908148	Acute Myeloid Leukemia	Adult Acute Monocytic Leukemia	Other_Heme	5.233333333	1.907482998
+SIDM01034	KOPN-8	ACH-001106	1330933	B-Lymphoblastic Leukemia	Childhood B Acute Lymphoblastic Leukemia	Other_Heme	9.633333333	1.976297755
+SIDM01036	JJN-3	ACH-000653	1327766	Plasma Cell Myeloma	Plasma Cell Myeloma	MM	8.833333333	2.664536258
+SIDM01038	JEKO-1	ACH-000357	1327765	B-Cell Non-Hodgkin's Lymphoma	Mantle Cell Lymphoma	Mature_B_Lymphoma_CLL	10.3	4.599729197
+SIDM01256	CEMC1			T-Lymphoblastic Leukemia	Childhood T Acute Lymphoblastic Leukemia	Other_Heme		
+SIDM01250	CEMC2			T-Lymphoblastic Leukemia	Childhood T Acute Lymphoblastic Leukemia	Other_Heme		
+SIDM01047	EM-2	ACH-000295	906855	Chronic Myelogenous Leukemia	Chronic Myelogenous Leukemia	Other_Heme	7.033333333	3.416845222
+SIDM01048	EJM	ACH-000821	1297447	Plasma Cell Myeloma	Plasma Cell Myeloma	MM	16.03333333	2.939033512
+SIDM01057	GDM-1	ACH-000081	906870	Acute Myeloid Leukemia	Adult Acute Myeloid Leukemia	Other_Heme	5.833333333	2.051963356
+SIDM01058	GRANTA-519	ACH-000073	1303897	B-Cell Non-Hodgkin's Lymphoma	Mantle Cell Lymphoma	Mature_B_Lymphoma_CLL	4.566666667	1.890870719
+SIDM01063	HD-MY-Z	ACH-000190	907050	Acute Myeloid Leukemia	Adult Acute Myeloid Leukemia	Other_Heme	7.1	2.441296741
+SIDM01064	HDLM-2	ACH-000267	924110	Hodgkin's Lymphoma	Hodgkin's Lymphoma	Other_Heme	8.5	1.89009284
+SIDM01073	HC-1	ACH-002242	907044	Other Blood Cancers	Hairy Cell Leukemia	Other_Heme	5.4	3.901350726
+SIDM01076	697	ACH-000070	906800	B-Lymphoblastic Leukemia	Childhood B Acute Lymphoblastic Leukemia	Other_Heme	5.666666667	1.98303841
+SIDM01089	RL	ACH-000371	910861	B-Cell Non-Hodgkin's Lymphoma	Diffuse Large B-Cell Lymphoma	Mature_B_Lymphoma_CLL	10.43333333	2.054722429
+SIDM01092	RF-48	ACH-002301	909697	B-Cell Non-Hodgkin's Lymphoma	Lymphoma	Mature_B_Lymphoma_CLL	8.133333333	2.046387351
+SIDM01102	WIL2-NS	ACH-002316	1331049	Non-Cancerous	Hereditary Spherocytosis	Other_Heme	11.1	2.017505488
+SIDM01049	EHEB	ACH-000038	906854	Non-Cancerous	Non-Cancerous	Other_Heme	4.566666667	1.916460766
+SIDM01148	NCI-H929	ACH-000050	724825	Plasma Cell Myeloma	Plasma Cell Myeloma	MM	7.166666667	1.899152788
+SIDM01154	SUP-T1	ACH-000953	909743	T-Lymphoblastic Leukemia	Childhood Precursor T Lymphoblastic Lymphoma	Other_Heme	67.66666667	1.929531464
+SIDM01172	THP-1	ACH-000146	909771	Acute Myeloid Leukemia	Childhood Acute Differentiated Monocytic Leukemia	Other_Heme	7.766666667	2.125615122
+SIDM01176	SUP-B15	ACH-000059	1247871	B-Lymphoblastic Leukemia	Childhood B Acute Lymphoblastic Leukemia	Other_Heme	6.0	1.979448728
+SIDM01198	ST486	ACH-000567	910906	Burkitt's Lymphoma	Burkitt's Lymphoma	Mature_B_Lymphoma_CLL	6.933333333	2.078356811
+SIDM01201	NK-92MI	ACH-002289	1330981	Other Blood Cancers	Natural Killer Cell Lymphoblastic Leukemia or Lymphoma	Other_Heme	6.433333333	3.494264803
+SIDM01217	MY-M12	ACH-002276	1330960	Other Blood Cancers	Acute Biphenotypic Leukemia	Other_Heme	10.5	1.975625588
+SIDM01177	SUP-B8	ACH-002308	910209	B-Lymphoblastic Leukemia	Childhood B Acute Lymphoblastic Leukemia	Other_Heme	4.666666667	1.981028028
+SIDM01969	MYLA	ACH-001134		T-Cell Non-Hodgkin's Lymphoma	T-Cell Non-Hodgkin's Lymphoma	Other_Heme		
+SIDM00376	MHH-CALL-4	ACH-000156	908133	B-Lymphoblastic Leukemia	Childhood B Acute Lymphoblastic Leukemia	Other_Heme	4.766666667	1.931649468
+SIDM01244	Jurkat-Clone-E6-1			T-Lymphoblastic Leukemia	Childhood T Acute Lymphoblastic Leukemia	Other_Heme		
+SIDM00001	MEC-1	ACH-000405	1330943	Other Blood Cancers	Chronic Lymphocytic Leukemia	Mature_B_Lymphoma_CLL		
+SIDM00009	MC-1010	ACH-002390	907798	Acute Myeloid Leukemia	Acute Myeloid Leukemia	Other_Heme		1.956561381
+SIDM00018	K052	ACH-000498	907284;1330932	Acute Myeloid Leukemia	Adult Acute Myeloid Leukemia	Other_Heme	8.366666667	2.072856827
+SIDM00070	CRO-AP3	ACH-002393	1297440	B-Cell Non-Hodgkin's Lymphoma	Primary Effusion Lymphoma	Mature_B_Lymphoma_CLL		3.646216611
+SIDM00074	BL-70	ACH-000402	910707	Burkitt's Lymphoma	Burkitt's Lymphoma	Mature_B_Lymphoma_CLL		2.01324565
+SIDM01392	L-82	ACH-001111		T-Cell Non-Hodgkin's Lymphoma	Anaplastic Large Cell Lymphoma	Other_Heme		
+SIDM00121	CCRF-CEM	ACH-001738	905952	T-Lymphoblastic Leukemia	Childhood T Acute Lymphoblastic Leukemia	Other_Heme	40.43333333	1.976164792
+SIDM01361	Mac-2A	ACH-001119		Other Blood Cancers	Anaplastic Large Cell Lymphoma	Other_Heme		
+SIDM01369	Mac-1			T-Cell Non-Hodgkin's Lymphoma	Cutaneous T-Cell Lymphoma	Other_Heme		
+SIDM01379	OCI-My7	ACH-000436		Plasma Cell Myeloma	Plasma Cell Myeloma	MM		
+SIDM01389	SZ-4			T-Cell Non-Hodgkin's Lymphoma	Mycosis Fungoides and Sezary Syndrome	Other_Heme		
+SIDM01417	U-2904	ACH-001677		B-Cell Non-Hodgkin's Lymphoma	Centroblastic Lymphoma	Mature_B_Lymphoma_CLL		
+SIDM01429	CII	ACH-001485		Other Blood Cancers	Chronic Lymphocytic Leukemia	Mature_B_Lymphoma_CLL		
+SIDM00145	MOLT-4	ACH-001127	905958	T-Lymphoblastic Leukemia	Adult T Acute Lymphoblastic Leukemia	Other_Heme	142.7333333	4.080142865
+SIDM01424	SEM	ACH-000782		B-Lymphoblastic Leukemia	B Acute Lymphoblastic Leukemia	Other_Heme		
+SIDM01428	HB1119	ACH-001736		B-Lymphoblastic Leukemia	B Acute Lymphoblastic Leukemia	Other_Heme		
+SIDM01470	TF-1	ACH-000387		Acute Myeloid Leukemia	Erythroleukemia	Other_Heme		
+SIDM01496	FE-PD	ACH-001068		T-Cell Non-Hodgkin's Lymphoma	Anaplastic Large Cell Lymphoma	Other_Heme		
+SIDM01498	F-36P	ACH-000487		Acute Myeloid Leukemia	Myelodysplastic syndrome	Other_Heme		
+SIDM01506	DL-40	ACH-001060		T-Cell Non-Hodgkin's Lymphoma	Anaplastic Large Cell Lymphoma	Other_Heme		
+SIDM01508	DERL-7			T-Cell Non-Hodgkin's Lymphoma	Hepatosplenic T-cell Lymphoma	Other_Heme		
+SIDM01471	KYO-1	ACH-000604		Chronic Myelogenous Leukemia	Chronic Myelogenous Leukemia	Other_Heme		
+SIDM01473	KMS-34	ACH-000541		Plasma Cell Myeloma	Plasma Cell Myeloma	MM		
+SIDM01509	DERL-2	ACH-001057		T-Cell Non-Hodgkin's Lymphoma	Hepatosplenic T-cell Lymphoma	Other_Heme		
+SIDM01515	BLUE-1	ACH-001450		Burkitt's Lymphoma	Burkitt's Lymphoma	Mature_B_Lymphoma_CLL		
+SIDM01525	AML-193	ACH-000557		Acute Myeloid Leukemia	Childhood Acute Myeloid Leukemia	Other_Heme		
+SIDM01531	CI-1	ACH-000687		B-Cell Non-Hodgkin's Lymphoma	B-Cell Non-Hodgkin's Lymphoma	Mature_B_Lymphoma_CLL		
+SIDM00327	L-428	ACH-000754	907322	Hodgkin's Lymphoma	Hodgkin's Lymphoma	Other_Heme	16.36666667	4.377803763
+SIDM01522	BDCM	ACH-000080		B-Lymphoblastic Leukemia	Acute Myeloid Leukemia	Other_Heme		
+SIDM01530	BCP-1	ACH-000923		B-Cell Non-Hodgkin's Lymphoma	Primary Effusion Lymphoma	Mature_B_Lymphoma_CLL		
+SIDM01552	Mac-2B			Other Blood Cancers	Anaplastic Large Cell Lymphoma	Other_Heme		
+SIDM01556	HuNS1	ACH-000829		Plasma Cell Myeloma	Plasma Cell Myeloma	MM		
+SIDM01558	CCRF-HSB-2	ACH-001737		T-Lymphoblastic Leukemia	Childhood T Acute Lymphoblastic Leukemia	Other_Heme		
+SIDM01566	Hs-616-T	ACH-000063		Hodgkin's Lymphoma	Hodgkin's Lymphoma	Other_Heme		
+SIDM01574	KMS-26	ACH-000588		Plasma Cell Myeloma	Plasma Cell Myeloma	MM		
+SIDM01576	KMS-18	ACH-000658		Plasma Cell Myeloma	Plasma Cell Myeloma	MM		
+SIDM00397	Set2	ACH-000195	1659820	Acute Myeloid Leukemia	Adult Acute Megakaryoblastic Leukemia	Other_Heme		1.945504812
+SIDM00363	P31-FUJ	ACH-000770	909253	Acute Myeloid Leukemia	Acute Myeloid Leukemia	Other_Heme	22.73333333	2.043389623
+SIDM00364	P30-OHK	ACH-002059	909252	B-Lymphoblastic Leukemia	Childhood B Acute Lymphoblastic Leukemia	Other_Heme	45.43333333	1.885405561
+SIDM00388	MHH-PREB-1	ACH-002272	908136	B-Cell Non-Hodgkin's Lymphoma	B-Cell Non-Hodgkin's Lymphoma	Mature_B_Lymphoma_CLL	63.26666667	1.985209663
+SIDM01618	HPB-ALL	ACH-000942		B-Lymphoblastic Leukemia	Childhood T Acute Lymphoblastic Leukemia	Other_Heme		
+SIDM01621	HNT-34	ACH-000299		Acute Myeloid Leukemia	Adult Acute Myeloid Leukemia	Other_Heme		
+SIDM01555	INA-6	ACH-000512		Plasma Cell Myeloma	Plasma Cell Myeloma	MM		
+SIDM01567	Hs-611-T	ACH-000069		Hodgkin's Lymphoma	Hodgkin's Lymphoma	Other_Heme		
+SIDM01573	KMS-27	ACH-000576		Plasma Cell Myeloma	Plasma Cell Myeloma	MM		
+SIDM01575	KMS-20	ACH-000426		Plasma Cell Myeloma	Plasma Cell Myeloma	MM		
+SIDM01577	KMM-1	ACH-000889		Plasma Cell Myeloma	Plasma Cell Myeloma	MM		
+SIDM01581	Ki-JK	ACH-000773		T-Cell Non-Hodgkin's Lymphoma	Anaplastic Large Cell Lymphoma	Other_Heme		
+SIDM00435	MOLM-16	ACH-000369	1330948	Acute Myeloid Leukemia	Adult Acute Myeloid Leukemia	Other_Heme	9.6	3.333563449
+SIDM01589	KE-97	ACH-000167		Plasma Cell Myeloma	Mucinous Gastric Adenocarcinoma	MM		
+SIDM00459	OCI-LY7	ACH-001617	1659819	B-Cell Non-Hodgkin's Lymphoma	Diffuse Large B-Cell Lymphoma	Mature_B_Lymphoma_CLL	5.666666667	1.935720171
+SIDM01625	F-36E			Acute Myeloid Leukemia	Myelodysplastic syndrome	Other_Heme		
+SIDM01627	SEM-K2	ACH-001735		B-Lymphoblastic Leukemia	B Acute Lymphoblastic Leukemia	Other_Heme		
+SIDM01631	CI	ACH-001484		Other Blood Cancers	Chronic Lymphocytic Leukemia	Mature_B_Lymphoma_CLL		
+SIDM00404	SU-DHL-16	ACH-002307	1331034	B-Cell Non-Hodgkin's Lymphoma	B-Cell Non-Hodgkin's Lymphoma	Mature_B_Lymphoma_CLL	6.666666667	2.068393924
+SIDM00422	SUP-HD1	ACH-001203	1331039	Hodgkin's Lymphoma	Hodgkin's Lymphoma	Other_Heme	47.63333333	1.974498127
+SIDM00431	MOLT-16	ACH-000918	908147	T-Lymphoblastic Leukemia	Childhood T Acute Lymphoblastic Leukemia	Other_Heme	34.23333333	1.963405367
+SIDM00412	WSU-NHL	ACH-001709	909785	B-Cell Non-Hodgkin's Lymphoma	Follicular Lymphoma	Mature_B_Lymphoma_CLL	30.2	2.004448807
+SIDM00429	NALM-6	ACH-000938	908158	B-Lymphoblastic Leukemia	Adult B Acute Lymphoblastic Leukemia	Other_Heme	53.06666667	1.939966647
+SIDM00433	MOLT-13	ACH-000795	908146	T-Lymphoblastic Leukemia	Childhood T Acute Lymphoblastic Leukemia	Other_Heme	32.13333333	1.973910098
+SIDM00438	MN-60	ACH-002275	908143	B-Lymphoblastic Leukemia	B Acute Lymphoblastic Leukemia	Other_Heme	38.43333333	1.979442933
+SIDM00447	REH	ACH-000960	909696	B-Lymphoblastic Leukemia	Childhood B Acute Lymphoblastic Leukemia	Other_Heme	47.1	1.953546606
+SIDM01640	M-07e	ACH-000602		Acute Myeloid Leukemia	Childhood Acute Megakaryoblastic Leukemia	Other_Heme		
+SIDM01656	KMS-28-PE			Plasma Cell Myeloma	Plasma Cell Myeloma	MM		
+SIDM01662	KHM-1B	ACH-000564		Plasma Cell Myeloma	Plasma Cell Myeloma	MM		
+SIDM01686	NALM-1	ACH-000462		Chronic Myelogenous Leukemia	Chronic Myelogenous Leukemia	Other_Heme		
+SIDM01688	MUTZ-6			B-Lymphoblastic Leukemia	B Acute Lymphoblastic Leukemia	Other_Heme		
+SIDM01690	MOLP-2	ACH-000453		Plasma Cell Myeloma	Plasma Cell Myeloma	MM		
+SIDM01692	MJ	ACH-000077		T-Cell Non-Hodgkin's Lymphoma	Cutaneous T-Cell Lymphoma	Other_Heme		
+SIDM01694	KASUMI-2	ACH-000728		B-Lymphoblastic Leukemia	B Acute Lymphoblastic Leukemia	Other_Heme		
+SIDM01700	Hs 751.T	ACH-000165		Hodgkin's Lymphoma	Hodgkin's Lymphoma	Other_Heme		
+SIDM01706	Hs-604-T	ACH-001093		Hodgkin's Lymphoma	Hodgkin's Lymphoma	Other_Heme		
+SIDM01718	COLO-775	ACH-001043		Plasma Cell Myeloma	Plasma Cell Myeloma	MM		
+SIDM00608	KMS-11	ACH-000714	1659817	Plasma Cell Myeloma	Plasma Cell Myeloma	MM	17.93333333	3.090489832
+SIDM01657	KMS-28-BM	ACH-000419		Plasma Cell Myeloma	Plasma Cell Myeloma	MM		
+SIDM01661	KHYG-1	ACH-001100		Other Blood Cancers	Natural Killer Cell Lymphoblastic Leukemia or Lymphoma	Other_Heme		
+SIDM01667	Mino	ACH-000220		B-Cell Non-Hodgkin's Lymphoma	Mantle Cell Lymphoma	Mature_B_Lymphoma_CLL		
+SIDM01669	NCI-BL2077			Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM01685	NALM-19	ACH-000130		B-Lymphoblastic Leukemia	B Acute Lymphoblastic Leukemia	Other_Heme		
+SIDM01687	MUTZ-7			B-Lymphoblastic Leukemia	B Acute Lymphoblastic Leukemia	Other_Heme		
+SIDM01689	MUTZ-5	ACH-000492		B-Lymphoblastic Leukemia	B Acute Lymphoblastic Leukemia	Other_Heme		
+SIDM01691	MOLM-6	ACH-000321		Chronic Myelogenous Leukemia	Chronic Myelogenous Leukemia	Other_Heme		
+SIDM01693	MHH-CALL-3	ACH-000032		B-Lymphoblastic Leukemia	Childhood B Acute Lymphoblastic Leukemia	Other_Heme		
+SIDM01695	KASUMI-6	ACH-000166		Acute Myeloid Leukemia	Adult Acute Myeloid Leukemia	Other_Heme		
+SIDM01727	JK-1	ACH-000241		Chronic Myelogenous Leukemia	Chronic Myelogenous Leukemia	Other_Heme		
+SIDM00641	NAMALWA	ACH-000944	908159	Burkitt's Lymphoma	Epstein-Barr Virus-Related Burkitt s Lymphoma	Mature_B_Lymphoma_CLL	15.03333333	3.278716626
+SIDM00661	HT	ACH-000914	907063	B-Cell Non-Hodgkin's Lymphoma	Diffuse Large B-Cell Lymphoma	Mature_B_Lymphoma_CLL	46.73333333	1.922459543
+SIDM01737	KARPAS-384	ACH-001097		T-Cell Non-Hodgkin's Lymphoma	Cutaneous T-Cell Lymphoma	Other_Heme		
+SIDM01734	HuT-102	ACH-000612		T-Cell Non-Hodgkin's Lymphoma	Cutaneous T-Cell Lymphoma	Other_Heme		
+SIDM01732	J82-EBV	ACH-002379		Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM01756	NCO2	ACH-000076		Chronic Myelogenous Leukemia	Chronic Myelogenous Leukemia	Other_Heme		
+SIDM01758	Toledo	ACH-000285		B-Cell Non-Hodgkin's Lymphoma	Diffuse Large B-Cell Lymphoma	Mature_B_Lymphoma_CLL		
+SIDM01776	PCM6	ACH-001162		Plasma Cell Myeloma	Plasma Cell Myeloma	MM		
+SIDM01778	OCI-Ly3	ACH-000158		B-Cell Non-Hodgkin's Lymphoma	Diffuse Large B-Cell Lymphoma	Mature_B_Lymphoma_CLL		
+SIDM01780	NU-DHL-1	ACH-000388		B-Cell Non-Hodgkin's Lymphoma	Diffuse Large B-Cell Lymphoma	Mature_B_Lymphoma_CLL		
+SIDM01787	SHI-1	ACH-001647		Acute Monocytic Leukemia	Adult Acute Monocytic Leukemia	Other_Heme		
+SIDM00808	JiyoyeP-2003	ACH-002252	907268	Burkitt's Lymphoma	Epstein-Barr Virus-Related Burkitt s Lymphoma	Mature_B_Lymphoma_CLL	9.266666667	1.98555878
+SIDM00845	Daudi	ACH-000786	906831	Burkitt's Lymphoma	Epstein-Barr Virus-Related Burkitt s Lymphoma	Mature_B_Lymphoma_CLL	55.0	3.901892616
+SIDM00859	Farage	ACH-001498	1297449	B-Cell Non-Hodgkin's Lymphoma	Diffuse Large B-Cell Lymphoma	Mature_B_Lymphoma_CLL	35.7	1.975276974
+SIDM00863	EB2	ACH-001064	906846	Burkitt's Lymphoma	Epstein-Barr Virus-Related Burkitt s Lymphoma	Mature_B_Lymphoma_CLL	18.96666667	3.577455563
+SIDM01759	TO-175-T	ACH-000125		Hodgkin's Lymphoma	Hodgkin's Lymphoma	Other_Heme		
+SIDM01773	REC-1	ACH-000068		B-Cell Non-Hodgkin's Lymphoma	Mantle Cell Lymphoma	Mature_B_Lymphoma_CLL		
+SIDM01775	Pfeiffer	ACH-000140		B-Cell Non-Hodgkin's Lymphoma	Diffuse Large B-Cell Lymphoma	Mature_B_Lymphoma_CLL		
+SIDM01784	SMZ-1	ACH-001197		T-Cell Non-Hodgkin's Lymphoma	T-Cell Non-Hodgkin's Lymphoma	Other_Heme		
+SIDM01797	KMS-28PE	ACH-001541		Plasma Cell Myeloma	Plasma Cell Myeloma	MM		
+SIDM01799	KML-1	ACH-001539		B-Cell Non-Hodgkin's Lymphoma	B-Cell Non-Hodgkin's Lymphoma	Mature_B_Lymphoma_CLL		
+SIDM01817	HG-3	ACH-001520		Other Blood Cancers	Chronic Lymphocytic Leukemia	Mature_B_Lymphoma_CLL		
+SIDM01831	U-HO1	ACH-001685		Hodgkin's Lymphoma	Hodgkin's Lymphoma	Other_Heme		
+SIDM01841	OCI-M2	ACH-001618		Acute Myeloid Leukemia	Adult Acute Myeloid Leukemia	Other_Heme		
+SIDM00946	DND-41	ACH-000981	1297446	T-Lymphoblastic Leukemia	Childhood T Acute Lymphoblastic Leukemia	Other_Heme	67.7	3.841096436
+SIDM00948	DG-75	ACH-002232	906838	Burkitt's Lymphoma	Burkitt's Lymphoma	Mature_B_Lymphoma_CLL	47.76666667	1.948466459
+SIDM00951	CTV-1	ACH-002222	753548	T-Lymphoblastic Leukemia	Adult T Acute Lymphoblastic Leukemia	Other_Heme	115.3333333	2.008443251
+SIDM01016	Jurkat	ACH-000995	998184	T-Lymphoblastic Leukemia	Childhood T Acute Lymphoblastic Leukemia	Other_Heme	139.2666667	1.939631396
+SIDM01858	Ri-1	ACH-000398		B-Cell Non-Hodgkin's Lymphoma	Diffuse Large B-Cell Lymphoma	Mature_B_Lymphoma_CLL		
+SIDM01864	SKNO-1	ACH-001656		Acute Myeloid Leukemia	Adult Acute Myeloid Leukemia	Other_Heme		
+SIDM01868	MTA	ACH-001132		Other Blood Cancers	Natural Killer Cell Lymphoblastic Leukemia or Lymphoma	Other_Heme		
+SIDM01876	OCI-My5	ACH-000854		Plasma Cell Myeloma	Plasma Cell Myeloma	MM		
+SIDM01880	NKL	ACH-001143		Other Blood Cancers	Natural Killer Cell Lymphoblastic Leukemia or Lymphoma	Other_Heme		
+SIDM01882	OCI-Ly12	ACH-001147		T-Cell Non-Hodgkin's Lymphoma	Malignant Non-Hodgkin Lymphoma, Cleaved Cell	Other_Heme		
+SIDM01884	MOTN-1	ACH-001130		Other Blood Cancers	T-Cell Large Granular Lymphocyte Leukemia	Other_Heme		
+SIDM01908	UT-7	ACH-001230		Acute Myeloid Leukemia	Adult Acute Megakaryoblastic Leukemia	Other_Heme		
+SIDM01926	UT-7-GM			Acute Myeloid Leukemia	Adult Acute Megakaryoblastic Leukemia	Other_Heme		
+SIDM01878	MZ1-B	ACH-002360		Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM00958	CML-T1	ACH-000920	910951	Chronic Myelogenous Leukemia	Chronic Myelogenous Leukemia	Other_Heme	57.83333333	1.9645276
+SIDM01004	KCL-22	ACH-000983	1330931	Chronic Myelogenous Leukemia	Chronic Myelogenous Leukemia	Other_Heme	63.93333333	2.173638925
+SIDM01855	PGA-1	ACH-001634		Other Blood Cancers	Chronic Lymphocytic Leukemia	Mature_B_Lymphoma_CLL		
+SIDM01859	SUP-T11	ACH-000122		T-Lymphoblastic Leukemia	Adult T Acute Lymphoblastic Leukemia	Other_Heme		
+SIDM01873	MUTZ-3	ACH-000084		Acute Myeloid Leukemia	Acute Myeloid Leukemia	Other_Heme		
+SIDM01877	OCI-Ly13-2	ACH-001148		B-Cell Non-Hodgkin's Lymphoma	Diffuse Large B-Cell Lymphoma	Mature_B_Lymphoma_CLL		
+SIDM01881	OCI-Ly13-1			B-Cell Non-Hodgkin's Lymphoma	Diffuse Large B-Cell Lymphoma	Mature_B_Lymphoma_CLL		
+SIDM01883	OCI-Ly10	ACH-001146		B-Cell Non-Hodgkin's Lymphoma	Diffuse Large B-Cell Lymphoma	Mature_B_Lymphoma_CLL		
+SIDM01913	U-HO1-PTPN1			Hodgkin's Lymphoma	Hodgkin's Lymphoma	Other_Heme		
+SIDM01925	UT-7-EPO			Acute Myeloid Leukemia	Adult Acute Megakaryoblastic Leukemia	Other_Heme		
+SIDM01931	UT-7-TPO			Acute Myeloid Leukemia	Adult Acute Megakaryoblastic Leukemia	Other_Heme		
+SIDM01879	MZ7-B	ACH-002361		Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM01940	CMK-86	ACH-001037		Acute Myeloid Leukemia	Childhood Acute Megakaryoblastic Leukemia	Other_Heme		
+SIDM01086	RS4-11	ACH-000874	909703	B-Lymphoblastic Leukemia	Adult B Acute Lymphoblastic Leukemia	Other_Heme	31.86666667	2.031825536
+SIDM01653	L542	ACH-002351		Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM01649	LB373-EBV	ACH-002355		Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM01386	NCI-BL1339			Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM01683	B240			Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM00883	HCC1395-BL	ACH-002382		Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM01673	NCI-BL1819			Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM00725	NCI-BL2347			Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM00707	NCI-BL2087	ACH-002368		Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM01680	NCI-BL1437	ACH-002364		Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM01645	LB996-EBV	ACH-002359		Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM01678	NCI-BL1184			Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM00674	HCC38-BL	ACH-002377		Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM00873	HCC1937-BL	ACH-002375		Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM01647	LB771-PBL	ACH-002357		Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM01681	NCI-BL128	ACH-002362		Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM00900	ARH-77	ACH-002210	906765	Non-Cancerous	Non-Cancerous	Other_Heme	5.0	2.001440629
+SIDM01650	LB2518-EBV	ACH-002354		Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM00868	HCC1143-BL	ACH-002378		Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM01641	LS1034-PBL	ACH-002376		Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM00705	NCI-BL209	ACH-002369		Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM01684	B239			Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM00696	HCC2218-BL	ACH-002383		Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM00869	HCC1187-BL	ACH-002373		Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM01652	LB1047-EBV	ACH-002352		Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM01849	PG-B95-8			Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM00773	HCC2157-BL	ACH-002381		Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM00714	NCI-BL2141			Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM00636	MC-CAR	ACH-002270	683665	Non-Cancerous	Non-Cancerous	Other_Heme	6.433333333	1.952202057
+SIDM00717	NCI-BL2171	ACH-002372		Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM01205	TUR	ACH-002314	909773	Acute Myeloid Leukemia	Adult Acute Monocytic Leukemia	Other_Heme	9.966666667	2.417340196
+SIDM01646	LB831-EBV	ACH-002358		Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM01651	LB2241-EBV	ACH-002353		Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM00790	NCI-BL2126	ACH-002371		Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM00736	NCI-BL2009	ACH-002366		Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM01254	P3HR-1	ACH-000707	1330988	Burkitt's Lymphoma	Epstein-Barr Virus-Related Burkitt s Lymphoma	Mature_B_Lymphoma_CLL		
+SIDM01263	J-RT3-T3-5		907391	T-Lymphoblastic Leukemia	Childhood T Acute Lymphoblastic Leukemia	Other_Heme		
+SIDM01245	BE-13	ACH-002216	906763	T-Lymphoblastic Leukemia	Childhood T Acute Lymphoblastic Leukemia	Other_Heme	13.2	3.505500721
+SIDM01247	Ramos-2G6-4C10	ACH-002300	910401	Burkitt's Lymphoma	Burkitt's Lymphoma	Mature_B_Lymphoma_CLL	9.966666667	1.939538699
+SIDM01251	H9	ACH-002240	907043	T-Cell Non-Hodgkin's Lymphoma	Mycosis Fungoides and Sezary Syndrome	Other_Heme	10.66666667	2.877716924
+SIDM01265	MM1S	ACH-000763	1659818	Plasma Cell Myeloma	Plasma Cell Myeloma	MM	9.666666667	1.938477495
+SIDM01259	GR-ST	ACH-002238	906877	B-Lymphoblastic Leukemia	Childhood B Acute Lymphoblastic Leukemia	Other_Heme	90.13333333	2.048255789
+SIDM00813	RPMI-6666	ACH-001182	909701	Non-Cancerous	Non-Cancerous	Other_Heme	3.866666667	1.952393982
+SIDM00712	NCI-BL2052	ACH-002367		Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM00632	IM-9	ACH-002247	753563	Non-Cancerous	Non-Cancerous	Other_Heme	5.266666667	1.96835778
+SIDM00876	HCC1599-BL	ACH-002374		Non-Cancerous	Non-Cancerous	Other_Heme		
+SIDM01648	LB647-PBL	ACH-002356		Non-Cancerous	Non-Cancerous	Other_Heme		

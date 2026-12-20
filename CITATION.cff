@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "Pan-Lineage Multi-Omic Deconstruction of the Genomic Complexity Cliff in Multiple Myeloma"
+message: "If you use this codebase, derived summary tables, or analytical framework, please cite it as below."
+type: software
+version: "1.0.0"
+date-released: "2026-12-20"
+license: MIT
+authors:
+  - family-names: Guo
+    given-names: Chao
+    orcid: "https://orcid.org/0000-0003-3729-4594"
+    affiliation: "Department of Hematology, China-Japan Friendship Hospital"
+keywords:
+  - multiple myeloma
+  - chronic lymphocytic leukemia
+  - Waldenstrom macroglobulinemia
+  - MALT lymphoma
+  - genomic complexity
+  - APOBEC
+  - chromothripsis
+  - long-lived plasma cells
+  - oncogene-induced senescence
+  - Shapley variance partitioning
+  - structural equation modeling
