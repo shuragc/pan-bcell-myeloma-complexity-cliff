@@ -1,7 +1,7 @@
 # Pan-Lineage Multi-Omic Deconstruction of the Genomic Complexity Cliff in Multiple Myeloma
 
 <!-- ZENODO-DOI-BADGE:START -->
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25446948.svg)](https://doi.org/10.5281/zenodo.25446948)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25447190.svg)](https://doi.org/10.5281/zenodo.25447190)
 <!-- ZENODO-DOI-BADGE:END -->
 
 Reproducible analytical pipeline, locked statistical tables, derived single-sample multi-omic scores, and publication-grade figures for the study:
